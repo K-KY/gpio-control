@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+    <title>GPIO 제어</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>전등 제어</h1>
+
+        <section class="module-card">
+            <h2>모듈 1</h2>
+
+            <p>
+                GPIO 핀:
+                <strong id="pin">17</strong>
+            </p>
+
+            <p>
+                현재 상태:
+                <strong id="status">확인 중</strong>
+            </p>
+
+            <div class="buttons">
+                <button onclick="turnOn()">켜기</button>
+                <button onclick="turnOff()">끄기</button>
+                <button onclick="toggle()">토글</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
